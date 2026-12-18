@@ -1,0 +1,14 @@
+# 비밀값·실행 환경
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# 본인 계좌 원자료·수집한 리뷰 원문 (공개하지 않음)
+data/toss_raw/
+data/reviews/*.csv
+!data/reviews/theme_counts.csv
+
+# 빌드 산출물
+src/attachment/attachment_v12.html
+src/attachment/out*
